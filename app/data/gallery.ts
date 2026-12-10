@@ -21,4 +21,4 @@ export const gallery = descriptions.map((alt, index) => ({
   alt,
 }));
 
-export const featuredPhotos = [3, 10, 4, 7, 1].map((number) => gallery[number - 1]);
+export const featuredPhotos = [3, 10].map((number) => gallery[number - 1]);

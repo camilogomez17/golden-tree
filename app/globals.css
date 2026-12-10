@@ -41,9 +41,8 @@ h3 { font-size: clamp(1.4rem, 2vw, 1.9rem); }
 .intro p, .gallery-intro { margin-top: .9rem; max-width: 55ch; color: var(--muted); }
 
 .photo-carousel { background: var(--cream); }
-.filmstrip { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3.55fr) minmax(0, 1fr); gap: .35rem; max-width: 106rem; margin-inline: auto; }
-.slide { position: relative; height: clamp(17rem, 38vw, 35rem); overflow: hidden; background: #ded2bc; }
-.slide-preview { opacity: .78; }
+.filmstrip { position: relative; max-width: 75rem; margin-inline: auto; }
+.slide { position: relative; height: min(66.67vw, 35rem); overflow: hidden; background: #ded2bc; }
 .photo { object-fit: cover; }
 .carousel-controls { position: absolute; bottom: .7rem; left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: .8rem; padding: .3rem; background: var(--white); color: var(--gold); }
 .carousel-controls button { display: grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; background: var(--cream); font-size: 1.25rem; cursor: pointer; }
@@ -71,8 +70,6 @@ h3 { font-size: clamp(1.4rem, 2vw, 1.9rem); }
 }
 
 @media (max-width: 700px) {
-  .filmstrip { grid-template-columns: minmax(0, 1fr); }
-  .slide-preview { display: none; }
   .shortcut-inner { grid-template-columns: minmax(0, 1fr); }
 }
 
