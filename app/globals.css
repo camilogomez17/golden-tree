@@ -42,9 +42,18 @@ h3 { font-size: clamp(1.4rem, 2vw, 1.9rem); }
 
 .photo-carousel { background: var(--cream); }
 .filmstrip { max-width: 75rem; margin-inline: auto; }
-.slide { overflow-x: auto; background: #ded2bc; }
-.slide img { display: block; max-width: none; height: auto; margin-inline: auto; }
-.slide:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
+.carousel-stage { display: grid; grid-template-columns: minmax(0, 1fr); background: #ded2bc; }
+.slide { display: flex; align-items: center; overflow-x: auto; }
+.slide img, .slide-preview img { display: block; flex: none; max-width: none; height: auto; }
+.slide img { margin-inline: auto; }
+.slide-preview { display: none; }
+.slide:focus-visible, .slide-preview:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
+
+@media (min-width: 64rem) {
+  .carousel-stage { grid-template-columns: minmax(0, 1fr) 540px minmax(0, 1fr); gap: .35rem; }
+  .slide-preview { display: flex; align-items: center; justify-content: center; overflow: hidden; opacity: .7; cursor: pointer; }
+  .slide-preview:hover, .slide-preview:focus-visible { opacity: 1; }
+}
 .photo { object-fit: cover; }
 .carousel-controls { display: flex; align-items: center; justify-content: center; gap: .8rem; padding: .3rem; background: var(--white); color: var(--gold); }
 .carousel-controls button { display: grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; background: var(--cream); font-size: 1.25rem; cursor: pointer; }
