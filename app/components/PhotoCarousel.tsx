@@ -2,12 +2,12 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import { featuredPhotos } from "../data/gallery";
+import { gallery } from "../data/gallery";
 
 export default function PhotoCarousel() {
   const [active, setActive] = useState(0);
-  const count = featuredPhotos.length;
-  const photo = featuredPhotos[active];
+  const count = gallery.length;
+  const photo = gallery[active];
 
   function move(offset: number) {
     setActive((current) => (current + offset + count) % count);
@@ -16,14 +16,14 @@ export default function PhotoCarousel() {
   return (
     <section className="photo-carousel" aria-label="Fotos de Golden Tree">
       <div className="filmstrip">
-        <div className="slide">
+        <div className="slide" tabIndex={0} role="region" aria-label="Foto a tamaño original">
           <Image
             src={photo.src}
             alt={photo.alt}
-            fill
+            width={photo.width}
+            height={photo.height}
+            unoptimized
             priority={active === 0}
-            sizes="(max-width: 75rem) 100vw, 75rem"
-            className="photo"
           />
         </div>
         <div className="carousel-controls">

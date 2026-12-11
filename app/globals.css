@@ -41,10 +41,12 @@ h3 { font-size: clamp(1.4rem, 2vw, 1.9rem); }
 .intro p, .gallery-intro { margin-top: .9rem; max-width: 55ch; color: var(--muted); }
 
 .photo-carousel { background: var(--cream); }
-.filmstrip { position: relative; max-width: 75rem; margin-inline: auto; }
-.slide { position: relative; height: min(66.67vw, 35rem); overflow: hidden; background: #ded2bc; }
+.filmstrip { max-width: 75rem; margin-inline: auto; }
+.slide { overflow-x: auto; background: #ded2bc; }
+.slide img { display: block; max-width: none; height: auto; margin-inline: auto; }
+.slide:focus-visible { outline: 2px solid var(--gold); outline-offset: -2px; }
 .photo { object-fit: cover; }
-.carousel-controls { position: absolute; bottom: .7rem; left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: .8rem; padding: .3rem; background: var(--white); color: var(--gold); }
+.carousel-controls { display: flex; align-items: center; justify-content: center; gap: .8rem; padding: .3rem; background: var(--white); color: var(--gold); }
 .carousel-controls button { display: grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; background: var(--cream); font-size: 1.25rem; cursor: pointer; }
 .carousel-controls button:hover { background: var(--line); }
 .carousel-controls output { white-space: nowrap; font-variant-numeric: tabular-nums; font-size: .85rem; }

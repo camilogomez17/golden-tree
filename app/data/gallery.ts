@@ -1,24 +1,92 @@
-const descriptions = [
-  "Letrero de Golden Tree sobre un escaparate de collares",
-  "Collares y bandejas de joyas en una vitrina",
-  "Vitrina panorámica con bandejas de joyas",
-  "Fachada negra con el emblema dorado de Golden Tree",
-  "Exhibición de collares bajo luces circulares",
-  "Entrada del local junto a un letrero de compra de oro",
-  "Vitrinas iluminadas en el interior del local",
-  "Entrada de Golden Tree vista desde un costado",
-  "Escaparate de Golden Tree junto a un letrero amarillo",
-  "Exhibición panorámica de collares en el local",
-  "Bandejas de joyas y collares detrás del cristal",
-  "Vitrina de collares bajo la iluminación del local",
-  "Vista exterior del local y sus letreros",
-  "Vitrinas de Golden Tree vistas desde la entrada",
-  "Emblema dorado y entrada de Golden Tree",
+export const gallery = [
+  {
+    src: "/golden_tree_1.jpeg",
+    alt: "Letrero de Golden Tree sobre un escaparate de collares",
+    width: 360,
+    height: 494,
+  },
+  {
+    src: "/golden_tree_2.jpeg",
+    alt: "Collares y bandejas de joyas en una vitrina",
+    width: 360,
+    height: 478,
+  },
+  {
+    src: "/golden_tree_3.jpeg",
+    alt: "Vitrina panorámica con bandejas de joyas",
+    width: 540,
+    height: 360,
+  },
+  {
+    src: "/golden_tree_4.jpeg",
+    alt: "Fachada negra con el emblema dorado de Golden Tree",
+    width: 359,
+    height: 540,
+  },
+  {
+    src: "/golden_tree_5.jpeg",
+    alt: "Exhibición de collares bajo luces circulares",
+    width: 360,
+    height: 478,
+  },
+  {
+    src: "/golden_tree_6.jpeg",
+    alt: "Entrada del local junto a un letrero de compra de oro",
+    width: 360,
+    height: 480,
+  },
+  {
+    src: "/golden_tree_7.jpeg",
+    alt: "Vitrinas iluminadas en el interior del local",
+    width: 360,
+    height: 480,
+  },
+  {
+    src: "/golden_tree_8.jpeg",
+    alt: "Entrada de Golden Tree vista desde un costado",
+    width: 360,
+    height: 480,
+  },
+  {
+    src: "/golden_tree_9.jpeg",
+    alt: "Escaparate de Golden Tree junto a un letrero amarillo",
+    width: 360,
+    height: 540,
+  },
+  {
+    src: "/golden_tree_10.jpeg",
+    alt: "Exhibición panorámica de collares en el local",
+    width: 540,
+    height: 360,
+  },
+  {
+    src: "/golden_tree_11.jpeg",
+    alt: "Bandejas de joyas y collares detrás del cristal",
+    width: 360,
+    height: 480,
+  },
+  {
+    src: "/golden_tree_12.jpeg",
+    alt: "Vitrina de collares bajo la iluminación del local",
+    width: 360,
+    height: 478,
+  },
+  {
+    src: "/golden_tree_13.jpeg",
+    alt: "Vista exterior del local y sus letreros",
+    width: 360,
+    height: 540,
+  },
+  {
+    src: "/golden_tree_14.jpeg",
+    alt: "Vitrinas de Golden Tree vistas desde la entrada",
+    width: 359,
+    height: 540,
+  },
+  {
+    src: "/golden_tree_15.jpeg",
+    alt: "Emblema dorado y entrada de Golden Tree",
+    width: 360,
+    height: 480,
+  },
 ];
-
-export const gallery = descriptions.map((alt, index) => ({
-  src: `/golden_tree_${index + 1}.jpeg`,
-  alt,
-}));
-
-export const featuredPhotos = [3, 10].map((number) => gallery[number - 1]);
