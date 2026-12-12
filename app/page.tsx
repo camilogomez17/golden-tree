@@ -2,6 +2,8 @@ import FAQ from "./components/FAQ";
 import UtilityRail from "./components/UtilityRail";
 import StructuredData from "./components/StructuredData";
 import ServicesGrid from "./components/ServicesGrid";
+import Image from "next/image";
+import { gallery } from "./data/gallery";
 import PhotoCarousel from "./components/PhotoCarousel";
 import { purchases, services } from "./data/site";
 
@@ -24,6 +26,6 @@ export default function Home() {
           <ServicesGrid items={services} className="service-grid" cardClassName="service-card"/>
         </div>
       </section>
-    <div className="shell"><FAQ title="Preguntas frecuentes" items={[{question:"¿Qué metales compran?",answer:"Compramos oro y plata, además de monedas de estos metales."},{question:"¿Compran diamantes?",answer:"Sí, compramos diamantes."},{question:"¿Ofrecen reparaciones?",answer:"Coordinamos el arreglo de joyas y realizamos pedidos especiales."}]}/></div></main>
+    <section className="shell content-section" aria-labelledby="preview-title"><h2 id="preview-title">Conoce Golden Tree</h2><div className="gallery-preview">{gallery.slice(0,3).map(photo=><a href="/galeria" key={photo.src}><Image src={photo.src} alt={photo.alt} width={photo.width} height={photo.height}/></a>)}</div><a className="header-action" href="/galeria">Ver galería completa ↗</a></section><div className="shell"><FAQ title="Preguntas frecuentes" items={[{question:"¿Qué metales compran?",answer:"Compramos oro y plata, además de monedas de estos metales."},{question:"¿Compran diamantes?",answer:"Sí, compramos diamantes."},{question:"¿Ofrecen reparaciones?",answer:"Coordinamos el arreglo de joyas y realizamos pedidos especiales."}]}/></div></main>
   );
 }
