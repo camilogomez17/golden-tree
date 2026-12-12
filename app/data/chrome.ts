@@ -17,15 +17,19 @@ export const business = {
     {
       "href": "/galeria",
       "label": "Galería"
+    },
+    {
+      "href": "/contacto",
+      "label": "Contacto"
     }
   ],
   "action": {
-    "href": "/compramos",
-    "label": "Qué compramos"
+    "href": "tel:+19298334537",
+    "label": "Llamar"
   },
   "subtitle": {
-    "href": "/servicios",
-    "label": "Servicios de joyería"
+    "href": "/contacto",
+    "label": "82-08 Roosevelt Ave, Jackson Heights, NY 11372, USA"
   },
   "directoryUrl": "https://calle-82-linktree.vercel.app/",
   "directoryLabel": "Directorio Calle 82",
