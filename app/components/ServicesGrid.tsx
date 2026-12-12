@@ -1,0 +1,1 @@
+export default function ServicesGrid({items,className,cardClassName}:{items:{name:string;description:string}[];className:string;cardClassName:string}){return <div className={className}>{items.map(({name,description})=><article className={cardClassName} key={name}><h3>{name}</h3><p>{description}</p></article>)}</div>;}
