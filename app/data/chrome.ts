@@ -19,6 +19,18 @@ export const business = {
       "label": "Galería"
     },
     {
+      "href": "/preguntas-frecuentes",
+      "label": "Preguntas frecuentes"
+    },
+    {
+      "href": "/ubicacion",
+      "label": "Ubicación"
+    },
+    {
+      "href": "/informacion",
+      "label": "Información de Golden Tree"
+    },
+    {
       "href": "/contacto",
       "label": "Contacto"
     }
@@ -28,7 +40,7 @@ export const business = {
     "label": "Llamar"
   },
   "subtitle": {
-    "href": "/contacto",
+    "href": "/ubicacion",
     "label": "82-08 Roosevelt Ave, Jackson Heights, NY 11372, USA"
   },
   "directoryUrl": "https://calle-82-linktree.vercel.app/",
