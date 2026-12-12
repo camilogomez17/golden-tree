@@ -9,7 +9,7 @@ export default function GalleryPage() {
     <main className="shell content-section" id="contenido">
       <h1>Galería</h1>
       <p className="gallery-intro">Conoce el local y las vitrinas de Golden Tree.</p>
-      <GalleryViewer photos={gallery} />
+      <GalleryViewer photos={gallery.map((p,i)=>({...p,category:[3,5,7,8,12,14].includes(i)?"Exterior":"Joyas y vitrinas"}))} />
     </main>
   );
 }
