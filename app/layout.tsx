@@ -1,3 +1,4 @@
+import "./site-chrome.css";
 import type { Metadata } from "next";
 import { SiteFooter, SiteHeader } from "./components/SiteChrome";
 import "./globals.css";
@@ -10,7 +11,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="es">
-      <body>
+      <body id="top">
         <SiteHeader />
         {children}
         <SiteFooter />
