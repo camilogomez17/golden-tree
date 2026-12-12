@@ -1,13 +1,14 @@
 "use client";
 
 import Image from "next/image";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { gallery } from "../data/gallery";
 
 const stageHeight = Math.max(...gallery.map(({ height }) => height));
 
 export default function PhotoCarousel() {
   const [active, setActive] = useState(0);
+  const touch = useRef<{x:number;y:number}|null>(null);
   const count = gallery.length;
   const photo = gallery[active];
 
@@ -25,7 +26,11 @@ export default function PhotoCarousel() {
   }
 
   return (
-    <section className="photo-carousel" aria-label="Fotos de Golden Tree">
+    <section className="photo-carousel" aria-label="Fotos de Golden Tree" aria-roledescription="carrusel" tabIndex={0}
+      onKeyDown={e=>{if(e.key==="ArrowLeft"||e.key==="ArrowRight"){e.preventDefault();move(e.key==="ArrowLeft"?-1:1);}}}
+      onTouchStart={e=>{touch.current=e.touches.length===1?{x:e.touches[0].clientX,y:e.touches[0].clientY}:null;}}
+      onTouchCancel={()=>{touch.current=null;}}
+      onTouchEnd={e=>{const start=touch.current;touch.current=null;if(!start||!e.changedTouches.length)return;const dx=e.changedTouches[0].clientX-start.x,dy=e.changedTouches[0].clientY-start.y;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy))move(dx<0?1:-1);}}>
       <div className="filmstrip">
         <div className="carousel-stage" style={{ height: stageHeight }}>
           {renderPreview(-1, "Ver foto anterior")}
