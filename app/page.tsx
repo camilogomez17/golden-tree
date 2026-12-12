@@ -1,3 +1,4 @@
+import {pageMetadata} from "./data/seo";
 import InquirySection from "./components/InquirySection";
 import BusinessContact from "./components/BusinessContact";
 import {location} from "./data/location";
@@ -29,3 +30,5 @@ export default function Home() {
     <InquirySection id="consultas" title="Consultas de joyería" description="Selecciona el motivo de tu consulta y llama para confirmar los detalles. Las valoraciones y los precios se confirman directamente con Golden Tree." items={[...purchases,...services].map(item=>({title:item.name,href:"tel:"+location.phone.replace(/[^+0-9]/g,""),action:"Consultar: "+item.name,accessibleLabel:"Llamar para consultar sobre "+item.name}))} note={location.hours}/><section className="shell content-section" aria-labelledby="preview-title"><h2 id="preview-title">Conoce Golden Tree</h2><div className="gallery-preview">{gallery.slice(0,3).map(photo=><a href="/galeria" key={photo.src}><Image src={photo.src} alt={photo.alt} width={photo.width} height={photo.height}/></a>)}</div><a className="header-action" href="/galeria">Ver galería completa ↗</a></section><div className="shell"><FAQ title="Preguntas frecuentes" items={[{question:"¿Qué metales compran?",answer:"Compramos oro y plata, además de monedas de estos metales."},{question:"¿Compran diamantes?",answer:"Sí, compramos diamantes."},{question:"¿Ofrecen reparaciones?",answer:"Coordinamos el arreglo de joyas y realizamos pedidos especiales."}]}/></div><BusinessContact {...location}/></main>
   );
 }
+
+export const metadata=pageMetadata("/","Compra de oro, plata y diamantes","Golden Tree compra oro, plata, monedas y diamantes y coordina reparaciones de joyas y pedidos especiales.");
