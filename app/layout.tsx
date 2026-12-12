@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { SiteFooter, SiteHeader } from "./components/SiteChrome";
 import "./globals.css";
 import "./site-chrome.css";
+import "./responsive.css";
 
 export const metadata: Metadata = {
   title: { default: "Golden Tree | Compra de oro, plata y diamantes", template: "%s | Golden Tree" },
