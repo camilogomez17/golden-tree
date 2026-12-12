@@ -1,3 +1,4 @@
+import ServiceTiles from "./components/ServiceTiles";
 import Filmstrip from "./components/Filmstrip";
 import FAQ from "./components/FAQ";
 import UtilityRail from "./components/UtilityRail";
@@ -11,9 +12,9 @@ export default function Home() {
   return (
     <main id="contenido" className="hotel-home"><StructuredData data={{"@type":"JewelryStore",name:"Golden Tree",description:"Compra de oro, plata, monedas y diamantes. Reparaciones y pedidos especiales."}}/>
       <Filmstrip photos={gallery.map(p=>({...p,title:p.alt}))}/>
-      <div className="shell"><UtilityRail label="Accesos directos" links={[{href:"#compramos",label:"Qué compramos"},{href:"#servicios",label:"Servicios de joyería"},{href:"/galeria",label:"Ver todas las fotos"}]}/></div>
+      <UtilityRail label="Información rápida" groups={[{label:"Compras",icon:"↗",items:[{label:"Oro, plata y diamantes",value:"Qué compramos",href:"/compramos"}]},{label:"Servicios",icon:"◇",items:[{label:"Joyería",value:"Reparaciones y pedidos",href:"/servicios"}]},{label:"Galería",icon:"▧",items:[{label:"Fotografías",value:"Ver galería",href:"/galeria"}]}]}/>
       <div className="hotel-overview-split"><div className="hotel-overview-info"><section className="filmstrip-intro"><h2>Compramos oro, plata y diamantes</h2><p>También compramos monedas de oro y plata, coordinamos reparaciones de joyas y realizamos pedidos especiales.</p><div className="home-intro-actions"><a className="button button-dark" href="/compramos">Qué compramos</a><a className="button button-outline" href="/servicios">Servicios</a></div></section></div><section className="services-section" id="compramos" aria-labelledby="purchase-title">
-        <h2 id="purchase-title">Qué compramos</h2>
+        <ServiceTiles title="Qué compramos" items={purchases.map(p=>({name:p.name,icon:"service"}))} href="/compramos" action="Ver todas las compras"/><h2 id="purchase-title">Catálogo de compras</h2>
         <ServicesGrid items={purchases} className="purchase-grid" cardClassName="purchase-card"/><div className="page-actions"><a href="/compramos">Explorar qué compramos</a></div>
       </section></div>
       <section className="services" id="servicios" aria-labelledby="services-title">
