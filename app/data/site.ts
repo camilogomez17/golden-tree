@@ -1,7 +1,7 @@
 export const navigation = [
   { href: "/", label: "Inicio" },
-  { href: "/#compramos", label: "Qué compramos" },
-  { href: "/#servicios", label: "Servicios" },
+  { href: "/compramos", label: "Qué compramos" },
+  { href: "/servicios", label: "Servicios" },
   { href: "/galeria", label: "Galería" },
 ];
 
