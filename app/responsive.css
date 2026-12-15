@@ -90,3 +90,52 @@ main p{line-height:1.65}
 .site-footer .footer-help h2,.site-footer .footer-column h3{color:inherit}
 main :is(a,button):focus-visible{outline:2px solid currentColor;outline-offset:3px}
 @media(max-width:767px){.business-contact .contact-actions .button{flex:1 1 140px}.section-heading h2{font-size:clamp(24px,6vw,32px)}.hotel-overview-split .filmstrip-intro,.hotel-overview-split>.services-section{padding-block:var(--section-space)}}
+
+/* Jewelry content rhythm and responsive actions */
+main.content-section{padding-block:clamp(28px,5vw,64px)}
+main.content-section>h1{margin-bottom:24px}
+main :is(.content-section,.services-section,.filmstrip-intro) h2+p{margin-top:14px}
+main p+p{margin-top:12px}
+main .page-actions,main .home-intro-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+main .page-actions a,main .home-intro-actions a,main .header-action{display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:center;border-radius:4px;padding:10px 16px}
+main .home-intro-actions a{border:1px solid var(--gold);color:var(--gold)}
+main .home-intro-actions .button-dark{background:var(--gold);color:white}
+.purchase-grid,.service-grid{gap:clamp(12px,2vw,24px)}
+.purchase-card,.service-card{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:clamp(16px,2vw,24px);border-radius:6px;min-width:0}
+.purchase-card p,.service-card p{margin:0}
+.purchase-card .detail-action,.service-card .detail-action{margin-top:auto;padding-top:12px;min-height:44px}
+.services-section>h2{margin-top:32px}
+#consultas .page-actions>div{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:16px;border:1px solid var(--line);border-radius:6px;min-width:0}
+#consultas .page-actions>div a{margin-top:auto}
+#consultas .page-actions+p{margin-top:24px}
+.gallery-preview{margin-block:24px}
+.gallery-preview+a{margin-top:8px}
+.gallery-intro+.category-tabs,.category-tabs{margin-block:20px 24px;gap:12px}
+.category-tabs button{padding:10px 16px;min-height:44px;border:1px solid var(--line);border-radius:4px}
+.category-tabs button[aria-pressed=true]{background:var(--gold);color:white}
+main.content-section section+p{margin-top:24px}
+.shared-faq .faq-item{padding-block:12px}
+.shared-faq .faq-item button{min-height:44px;gap:16px}
+.shared-faq .faq-item p{margin-top:12px;padding-bottom:8px}
+.contact-overview-grid>div{min-width:0}
+.contact-overview-grid h3+address{margin-top:12px}
+.business-contact .contact-actions{margin-block:20px}
+.business-contact .google-maps-reviews,.business-contact .business-socials{margin-top:24px}
+.google-maps-reviews a,.business-socials a,.location-directions a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+.business-socials h3{margin-bottom:12px}
+.business-socials ul{display:flex;flex-wrap:wrap;gap:8px 16px}
+.hotel-location-wide{margin-top:16px}
+.location-directions{display:flex;flex-wrap:wrap;gap:12px;padding-block:16px}
+.hotel-search-identity .hotel-search-name{color:var(--gold);margin-bottom:12px}
+.hotel-search-identity a,.filmstrip-arrow{color:var(--gold)}
+.hotel-utility-inner>div{min-width:0;flex:1}
+.utility-contact>div{gap:8px}
+.utility-contact a{display:inline-flex;align-items:center;min-height:44px}
+.site-footer .footer-help h2{margin-bottom:16px}
+.site-footer .footer-help>a,.site-footer .footer-column a{display:inline-flex;align-items:center;min-height:44px}
+.site-footer .footer-column{gap:12px}
+.site-footer .footer-split .footer-main{min-width:0}
+.service-dialog .page-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.service-dialog .page-actions a{color:white;padding:12px 16px;min-height:44px;border-radius:4px}
+@media(min-width:768px) and (max-width:1100px){.purchase-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:767px){.site-footer .footer-split,.site-footer .footer-split .footer-main{grid-template-columns:minmax(0,1fr);gap:20px}.site-footer .footer-column{gap:6px}.category-tabs{flex-wrap:wrap;overflow:visible}.hotel-overview-split .filmstrip-intro{padding-inline:16px}.hotel-overview-split>.services-section{padding-inline:16px}#consultas .page-actions{grid-template-columns:minmax(0,1fr)!important}.contact-overview-grid{gap:24px}.hotel-search-widget{padding:12px 16px}}
