@@ -7,7 +7,7 @@ import "./responsive.css";
 
 export const metadata: Metadata = {
  ...siteMetadata,
-  title: { default: "Golden Tree | Compra de oro, plata y diamantes", template: "%s | Golden Tree" },
+  title: { default: "Golden Tree Jewelry | Compra de oro, plata y diamantes", template: "%s | Golden Tree Jewelry" },
   description: "Compramos oro, plata, monedas y diamantes. Coordinamos reparaciones de joyas y realizamos pedidos especiales.",
 };
 
