@@ -1,7 +1,7 @@
 export type MapPlace={name:string;position:[number,number];address:string;logo:string;listing?:string};
 export const places:MapPlace[]=[
   {
-    "name": "Golden Tree",
+    "name": "Golden Tree Jewelry",
     "position": [
       40.7476089,
       -73.883526
