@@ -1,5 +1,5 @@
 export const business = {
-  "name": "Golden Tree",
+  "name": "Golden Tree Jewelry",
   "logo": "/icon.svg",
   "links": [
     {
@@ -28,7 +28,7 @@ export const business = {
     },
     {
       "href": "/informacion",
-      "label": "Información de Golden Tree"
+      "label": "Información de Golden Tree Jewelry"
     },
     {
       "href": "/contacto",
