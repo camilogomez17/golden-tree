@@ -1,7 +1,7 @@
 export const gallery = [
   {
     src: "/golden_tree_1.jpeg",
-    alt: "Letrero de Golden Tree sobre un escaparate de collares",
+    alt: "Letrero de Golden Tree Jewelry sobre un escaparate de collares",
     width: 360,
     height: 494,
   },
@@ -19,7 +19,7 @@ export const gallery = [
   },
   {
     src: "/golden_tree_4.jpeg",
-    alt: "Fachada negra con el emblema dorado de Golden Tree",
+    alt: "Fachada negra con el emblema dorado de Golden Tree Jewelry",
     width: 359,
     height: 540,
   },
@@ -43,13 +43,13 @@ export const gallery = [
   },
   {
     src: "/golden_tree_8.jpeg",
-    alt: "Entrada de Golden Tree vista desde un costado",
+    alt: "Entrada de Golden Tree Jewelry vista desde un costado",
     width: 360,
     height: 480,
   },
   {
     src: "/golden_tree_9.jpeg",
-    alt: "Escaparate de Golden Tree junto a un letrero amarillo",
+    alt: "Escaparate de Golden Tree Jewelry junto a un letrero amarillo",
     width: 360,
     height: 540,
   },
@@ -79,13 +79,13 @@ export const gallery = [
   },
   {
     src: "/golden_tree_14.jpeg",
-    alt: "Vitrinas de Golden Tree vistas desde la entrada",
+    alt: "Vitrinas de Golden Tree Jewelry vistas desde la entrada",
     width: 359,
     height: 540,
   },
   {
     src: "/golden_tree_15.jpeg",
-    alt: "Emblema dorado y entrada de Golden Tree",
+    alt: "Emblema dorado y entrada de Golden Tree Jewelry",
     width: 360,
     height: 480,
   },
