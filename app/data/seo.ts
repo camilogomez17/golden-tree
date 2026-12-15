@@ -1,6 +1,6 @@
 import type {Metadata} from "next";
 import {siteUrl} from "./site-url";
-const name="Golden Tree",socialImage="/golden_tree_4.jpeg",locale="es_US";
+const name="Golden Tree Jewelry",socialImage="/golden_tree_4.jpeg",locale="es_US";
 export const siteMetadata:Metadata={metadataBase:new URL(siteUrl)};
 export function pageMetadata(path:string,title:string,description:string):Metadata{
   const copy={title,description};
