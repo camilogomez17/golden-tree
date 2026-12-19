@@ -263,3 +263,10 @@ main.content-section section+p{margin-top:24px}
 .review-external-arrow{display:inline-block;position:relative;width:.72em;height:.72em;flex:none;vertical-align:baseline;margin-left:.15em}
 .review-external-arrow::before{content:"";position:absolute;right:0;top:0;width:.48em;height:.48em;border-top:1px solid currentColor;border-right:1px solid currentColor}
 .review-external-arrow::after{content:"";position:absolute;left:0;bottom:0;width:.88em;border-top:1px solid currentColor;transform:rotate(-45deg);transform-origin:left center}
+
+/* Keep the complete navigation visible without crowding the logo or call action. */
+@media(min-width:768px){
+ .site-header .header-inner{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px clamp(12px,2vw,24px)}
+ .site-header .header-inner .main-nav{min-width:0;flex-wrap:wrap;align-content:center;justify-content:center;gap:4px clamp(10px,1vw,16px);margin:0;overflow:visible}
+ .site-header .header-inner .main-nav a{min-height:44px;max-width:100%;padding:6px 0 3px;white-space:normal;text-align:center;overflow-wrap:anywhere}
+}

@@ -57,4 +57,4 @@ export const business = {
   "backTop": "Volver arriba"
 };
 
-export const primaryLinks = business.links.filter(link => ["/","/compramos","/servicios","/galeria","/ubicacion"].includes(link.href));
+export const primaryLinks = business.links;
