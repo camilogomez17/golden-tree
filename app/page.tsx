@@ -16,9 +16,10 @@ import {purchases, services} from "./data/site";
 
 export default function Home() {
   const reviewUrl = places[0].listing ?? directionsUrl;
+  const homePhotos = gallery.filter(photo => photo.src !== "/golden_tree_2.jpeg");
   return <main id="contenido" className="hotel-home">
     <StructuredData data={{"@type":"JewelryStore",name:location.name,url:siteUrl+"/",telephone:phoneUrl.slice(4),address:location.address,hasMap:reviewUrl,sameAs:socials.map(s=>s.url),description:"Compra de oro, plata, monedas y diamantes. Reparaciones y pedidos especiales."}}/>
-    <Filmstrip photos={gallery.map(p=>({...p,title:p.alt}))}/>
+    <Filmstrip photos={homePhotos.map(p=>({...p,title:p.alt}))}/>
     <QuickInfo/>
     <section className="client-intro">
       <h1>Compramos oro, plata y diamantes</h1>
@@ -38,7 +39,7 @@ export default function Home() {
     </section>
     <section className="shell content-section" aria-labelledby="preview-title">
       <h2 id="preview-title">Conoce Golden Tree Jewelry</h2>
-      <div className="gallery-preview">{gallery.slice(0,3).map(photo=><Link href="/galeria" key={photo.src}><Image src={photo.src} alt={photo.alt} width={photo.width} height={photo.height}/></Link>)}</div>
+      <div className="gallery-preview">{homePhotos.slice(0,3).map(photo=><Link href="/galeria" key={photo.src}><Image src={photo.src} alt={photo.alt} width={photo.width} height={photo.height}/></Link>)}</div>
       <div className="page-actions"><Link href="/galeria">Ver galería completa</Link><Link href="/informacion">Información de Golden Tree Jewelry</Link></div>
     </section>
     <div className="shell" id="preguntas-frecuentes"><FAQ title="Preguntas frecuentes" items={[
