@@ -41,7 +41,7 @@ export default function Home() {
       <div className="gallery-preview">{gallery.slice(0,3).map(photo=><Link href="/galeria" key={photo.src}><Image src={photo.src} alt={photo.alt} width={photo.width} height={photo.height}/></Link>)}</div>
       <div className="page-actions"><Link href="/galeria">Ver galería completa</Link><Link href="/informacion">Información de Golden Tree Jewelry</Link></div>
     </section>
-    <div className="shell"><FAQ title="Preguntas frecuentes" items={[
+    <div className="shell" id="preguntas-frecuentes"><FAQ title="Preguntas frecuentes" items={[
       {question:"¿Qué metales compran?",answer:"Compramos oro y plata, además de monedas de estos metales."},
       {question:"¿Compran diamantes?",answer:"Sí, compramos diamantes."},
       {question:"¿Ofrecen reparaciones?",answer:"Coordinamos el arreglo de joyas y realizamos pedidos especiales."}

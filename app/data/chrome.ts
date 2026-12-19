@@ -20,10 +20,6 @@ export const business = {
       "label": "Galería"
     },
     {
-      "href": "/preguntas-frecuentes",
-      "label": "Preguntas frecuentes"
-    },
-    {
       "href": "/ubicacion",
       "label": "Ubicación"
     },
