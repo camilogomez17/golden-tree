@@ -2,4 +2,13 @@
 import dynamic from "next/dynamic";
 import {places} from "../data/map-places";
 const BusinessMap=dynamic(()=>import("./BusinessMap"),{ssr:false,loading:()=> <div style={{height:340}} aria-busy="true"/>});
-export default function LocationMap({name,address,english=false}:{name:string;address:string;english?:boolean}){const selected=places.length===1?places: name.includes("Hotel")?places.filter(p=>p.name.includes("Hotel")):places.filter(p=>!p.name.includes("Hotel"));return <div className="hotel-location-wide" aria-label={name+" — "+address}><BusinessMap places={selected} english={english}/><div className="location-directions">{selected.map(p=><a key={p.name} href={"https://www.google.com/maps/dir/?api=1&destination="+p.position.join(",")} target="_blank" rel="noopener noreferrer">{english?"Get directions":"Cómo llegar"}{selected.length>1?" — "+p.name:""} ↗</a>)}</div></div>}
+
+export default function LocationMap({name,address,english=false}:{name:string;address:string;english?:boolean}) {
+  return <div className="hotel-location-wide" aria-label={name+" — "+address}>
+    <BusinessMap places={places} english={english}/>
+    <section className="directions-card" aria-label="Cómo llegar">
+      <h3>Cómo llegar</h3><p>{address}</p><p>Abre Google Maps e indica tu punto de partida para obtener las indicaciones.</p>
+      {places.map(place=><a key={place.name} className="button" href={"https://www.google.com/maps/dir/?api=1&destination="+place.position.join(",")} target="_blank" rel="noopener noreferrer">Obtener indicaciones en Google Maps ↗</a>)}
+    </section>
+  </div>;
+}

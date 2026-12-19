@@ -1,3 +1,4 @@
+import SocialLinks from "./components/SocialLinks";
 import {siteMetadata} from "./data/seo";
 import type { Metadata } from "next";
 import { SiteFooter, SiteHeader } from "./components/SiteChrome";
@@ -17,6 +18,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <body id="top">
         <SiteHeader />
         {children}
+        <SocialLinks />
         <SiteFooter />
       </body>
     </html>

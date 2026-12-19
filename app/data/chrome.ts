@@ -1,3 +1,4 @@
+import {phoneUrl} from "./location";
 export const business = {
   "name": "Golden Tree Jewelry",
   "logo": "/icon.svg",
@@ -40,7 +41,7 @@ export const business = {
     }
   ],
   "action": {
-    "href": "tel:+19298334537",
+    "href": phoneUrl,
     "label": "Llamar"
   },
   "subtitle": {
@@ -55,3 +56,5 @@ export const business = {
   "help": "¿En qué podemos ayudar?",
   "backTop": "Volver arriba"
 };
+
+export const primaryLinks = business.links.filter(link => ["/","/compramos","/servicios","/galeria","/ubicacion"].includes(link.href));
