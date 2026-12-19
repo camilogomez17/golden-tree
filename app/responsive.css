@@ -197,7 +197,7 @@ main.content-section section+p{margin-top:24px}
 .directions-card{margin-top:16px;padding:clamp(16px,3vw,24px);border:1px solid var(--line);border-radius:8px;background:var(--paper);display:grid;justify-items:start;gap:12px}
 .directions-card h3{color:var(--business-accent);font-weight:700;font-size:1.25rem}
 .directions-card p{margin:0}
-.directions-card a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;background:var(--business-accent);color:white;border-radius:4px;text-align:center}
+.directions-card a{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;max-width:100%;padding:10px 16px;background:var(--business-accent);color:white;border-radius:4px;text-align:center;text-decoration:none;white-space:normal;overflow-wrap:anywhere}
 @media(max-width:1000px){.client-catalog .purchase-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:767px){.information-photos .filmstrip-slide.is-current{width:100%;aspect-ratio:4/5}.client-catalog .service-grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:500px){.client-catalog .purchase-grid{grid-template-columns:minmax(0,1fr)}}
