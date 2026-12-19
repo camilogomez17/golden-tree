@@ -110,6 +110,7 @@ main .home-intro-actions .button-dark{background:var(--gold);color:white}
 #consultas .page-actions+p{margin-top:24px}
 .gallery-preview{margin-block:24px}
 .gallery-preview+a{margin-top:8px}
+.hotel-home .gallery-preview + .page-actions{justify-content:center}
 .gallery-intro+.category-tabs,.category-tabs{margin-block:20px 24px;gap:12px}
 .category-tabs button{padding:10px 16px;min-height:44px;border:1px solid var(--line);border-radius:4px}
 .category-tabs button[aria-pressed=true]{background:var(--gold);color:white}

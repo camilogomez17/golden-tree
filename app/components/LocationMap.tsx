@@ -3,12 +3,12 @@ import dynamic from "next/dynamic";
 import {places} from "../data/map-places";
 const BusinessMap=dynamic(()=>import("./BusinessMap"),{ssr:false,loading:()=> <div style={{height:340}} aria-busy="true"/>});
 
-export default function LocationMap({name,address,english=false}:{name:string;address:string;english?:boolean}) {
+export default function LocationMap({name,address,english=false,showDirections=true}:{name:string;address:string;english?:boolean;showDirections?:boolean}) {
   return <div className="hotel-location-wide" aria-label={name+" — "+address}>
     <BusinessMap places={places} english={english}/>
-    <section className="directions-card" aria-label="Cómo llegar">
+    {showDirections && <section className="directions-card" aria-label="Cómo llegar">
       <h3>Cómo llegar</h3><p>{address}</p><p>Abre Google Maps e indica tu punto de partida para obtener las indicaciones.</p>
       {places.map(place=><a key={place.name} className="button" href={"https://www.google.com/maps/dir/?api=1&destination="+place.position.join(",")} target="_blank" rel="noopener noreferrer">Obtener indicaciones en Google Maps ↗</a>)}
-    </section>
+    </section>}
   </div>;
 }
