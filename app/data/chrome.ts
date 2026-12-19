@@ -25,7 +25,7 @@ export const business = {
     },
     {
       "href": "/informacion",
-      "label": "Información de Golden Tree Jewelry"
+      "label": "Información"
     },
     {
       "href": "/contacto",
