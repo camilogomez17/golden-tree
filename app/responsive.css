@@ -143,3 +143,29 @@ main.content-section section+p{margin-top:24px}
 /* Preserve complete photographs without changing the carousel footprint. */
 .filmstrip-hero,.filmstrip-frame,.filmstrip-track,.filmstrip-slide,.filmstrip-thumb{background:#fff}
 .filmstrip-slide img,.filmstrip-slide.is-current img,.filmstrip-thumb img{display:block;width:100%;height:100%;object-fit:contain;object-position:center}
+
+
+/* Homepage quick links and purchase CTA */
+.hotel-home .hotel-utility-rail,
+.hotel-home .hotel-utility-mobile{background:var(--cream);border-color:var(--line)}
+.hotel-home .hotel-utility-inner{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:16px;padding:20px 24px}
+.hotel-home .utility-group{display:flex;flex-direction:column;gap:10px;padding:16px;border:1px solid var(--line);border-radius:6px;background:var(--white);text-align:center}
+.hotel-home .utility-group-heading{display:flex;align-items:center;justify-content:center;gap:10px;color:var(--gold);font-size:17px;font-weight:700}
+.hotel-home .utility-group-heading svg,.hotel-home .hotel-utility-tabs svg{flex-shrink:0;color:var(--gold)}
+.hotel-home .utility-contact{align-items:center;justify-content:center}
+.hotel-home .utility-contact>div{align-items:center;width:100%;gap:12px}
+.hotel-home .utility-contact .utility-link-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;width:100%;padding:10px 14px;border:1px solid var(--gold);border-radius:4px;background:var(--gold);color:var(--white);font-weight:600;text-align:center;text-decoration:none;overflow-wrap:anywhere}
+.hotel-home .utility-contact .utility-link-button:hover{background:#543b10;border-color:#543b10}
+.hotel-home .hotel-utility-tabs{border-color:var(--line)}
+.hotel-home .hotel-utility-tabs button{color:var(--gold)}
+.hotel-home .hotel-utility-panel .utility-contact>div{max-width:360px}
+.hotel-home .amenities-content{padding-bottom:28px;margin-bottom:28px;border-bottom:1px solid var(--line)}
+.hotel-home .amenities-action{margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+.hotel-home .amenities-all-button{min-height:44px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.hotel-home .amenities-all-button:hover{background:#543b10;color:var(--white)}
+.hotel-home .services-section>#purchase-title{margin-top:0;margin-bottom:16px}
+@media(max-width:767px){
+ .hotel-home .hotel-utility-tabs button{min-height:64px;gap:6px}
+ .hotel-home .hotel-utility-panel{padding:20px 16px}
+ .hotel-home .amenities-content{padding-bottom:24px;margin-bottom:24px}
+}
