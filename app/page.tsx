@@ -19,12 +19,7 @@ export default function Home() {
   return <main id="contenido" className="hotel-home">
     <StructuredData data={{"@type":"JewelryStore",name:location.name,url:siteUrl+"/",telephone:phoneUrl.slice(4),address:location.address,hasMap:reviewUrl,sameAs:socials.map(s=>s.url),description:"Compra de oro, plata, monedas y diamantes. Reparaciones y pedidos especiales."}}/>
     <Filmstrip photos={gallery.map(p=>({...p,title:p.alt}))}/>
-    <QuickInfo label="Información del negocio" items={[
-      {title:"Teléfono",detail:location.phone,action:"Llamar directamente",href:phoneUrl,icon:"phone"},
-      {title:"Servicios",detail:"Reparaciones y pedidos especiales",action:"Ver servicios",href:"/servicios",icon:"services"},
-      {title:"Dirección",detail:location.address,action:"Cómo llegar",href:"/ubicacion",icon:"location"},
-      {title:"Opiniones",detail:"Reseñas de nuestros clientes en Google",action:"Leer opiniones",href:reviewUrl,icon:"reviews",external:true},
-    ]}/>
+    <QuickInfo/>
     <section className="client-intro">
       <h1>Compramos oro, plata y diamantes</h1>
       <p>También compramos monedas de oro y plata, coordinamos reparaciones de joyas y realizamos pedidos especiales.</p>
